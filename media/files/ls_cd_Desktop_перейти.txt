@@ -1,0 +1,17 @@
+ls
+cd Desktop - перейти к файлу десктоп
+pwd - это показывает ну как бы адрес (/home/user/Desktop)
+cd .. - шаг назад
+cd - шаг в начало (/home/user)
+сd ../../ - два шага назад
+mkdir назпапка - создаст папку 
+touch назфайл - создаст файл
+rm main.js - удалить файл
+rm -r world - удалить дирикторию(папку)
+
+nano main.py изменить файл
+cat main.py - посмотреть содержимое не заходя
+mv main.py main_test.py - переименовать
+mv main_test.py /home/user/Desktop - перемещать
+python3 -m venv venv - создали венв но сейчас он пустой
+
